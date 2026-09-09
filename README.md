@@ -16,6 +16,19 @@ that back every table and numeric claim in the paper.
 > stochastic-aware (multi-seed) rescoring included. Superseded artifacts are
 > not part of this release.
 
+## License
+
+Except where otherwise noted, the datasets, evaluation results, and documentation
+in this release are licensed under the **Creative Commons Attribution 4.0
+International (CC BY 4.0)** license. You may share and adapt these materials,
+including for commercial purposes, provided you give appropriate credit, link to
+the license, and indicate any changes.
+
+See [LICENSE](LICENSE) for the full terms or the
+[CC BY 4.0 summary](https://creativecommons.org/licenses/by/4.0/).
+This license applies to this data release, not to the separate SimAgent code
+repository or third-party models and software, which retain their own licenses.
+
 ## Layout
 
 ```
